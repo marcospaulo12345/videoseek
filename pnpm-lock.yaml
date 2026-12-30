@@ -1,0 +1,17 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  apps/api:
+    dependencies:
+      '@videoseek/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
+
+  packages/shared: {}

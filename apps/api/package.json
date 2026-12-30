@@ -1,0 +1,13 @@
+{
+  "name": "@videoseek/api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@videoseek/shared": "workspace:*"
+  }
+}
